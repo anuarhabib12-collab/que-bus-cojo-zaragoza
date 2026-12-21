@@ -1,0 +1,28 @@
+¿QUÉ BUS COJO? · ZARAGOZA
+=========================
+
+Planificador de rutas en bus urbano y tranvía de Zaragoza.
+
+CÓMO ABRIRLA
+- Lo más fácil: sube esta carpeta a GitHub Pages, Netlify o cualquier hosting (https).
+  Así funcionan la ubicación en directo, compartir y la instalación como app.
+- En tu ordenador: abre una terminal en esta carpeta y ejecuta
+      python3 -m http.server 8000
+  y entra en http://localhost:8000
+  (Hacer doble clic en index.html no basta: el navegador bloquea la carga de red.json.)
+
+INSTALARLA EN EL MÓVIL (con la web ya en https)
+- iPhone (Safari): botón Compartir → «Añadir a pantalla de inicio».
+- Android (Chrome): menú ⋮ → «Instalar aplicación» o «Añadir a pantalla de inicio».
+Se abre a pantalla completa con su icono y, tras la primera visita, funciona sin conexión.
+
+NOVEDADES
+- Alcance «¿Hasta dónde llego?»: pestaña Alcance. Colorea las zonas a 10, 20, 30 y 45 min.
+  Toca el mapa para ver cuánto tardas a ese punto.
+- Paradas cerca: toca un punto del mapa → «Paradas cerca» (o «Paradas cerca de mí» con GPS).
+- Compartir trayecto: botón junto a «Empezar ruta».
+- Animación: un bus o tranvía recorre la ruta elegida en el mapa.
+- App instalable con icono y uso sin conexión.
+
+Los tiempos son estimaciones con la espera media de cada línea; consulta el tiempo real
+de la parada (enlace en cada parada) antes de salir.
